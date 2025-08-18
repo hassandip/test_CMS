@@ -1,0 +1,31 @@
+backend:
+  name: git-gateway   # Works great on Netlify with Identity + Git Gateway
+  branch: main
+
+media_folder: "images/uploads"   # where files are stored in repo
+public_folder: "/images/uploads" # how the site accesses them
+
+site_url: "/"                    # optional but nice to have
+publish_mode: editorial_workflow # optional (draft → review → publish)
+
+collections:
+  - label: "Store"
+    name: "store"
+    files:
+      - label: "Products"
+        name: "products"
+        file: "data/products.json"
+        format: "json"
+        fields:
+          - label: "Products"
+            name: "products"
+            widget: "list"
+            summary: "{{fields.name}} — ${{fields.price}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Price (per kg)", name: "price", widget: "number", value_type: "float", min: 0 }
+              - { label: "Badge", name: "badge", widget: "select", required: false, options: ["Fresh","Premium","Organic","Wagyu"] }
+              - { label: "Category", name: "category", widget: "select", options: ["beef","lamb","poultry","other"], default: "beef" }
+              - { label: "Image", name: "image", widget: "image", choose_url: true }
+              - { label: "Featured?", name: "featured", widget: "boolean", default: false }

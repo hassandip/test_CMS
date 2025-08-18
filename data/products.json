@@ -1,0 +1,32 @@
+{
+    "products": [
+      {
+        "name": "Prime Ribeye Steak",
+        "description": "Marbled to perfection, aged 21 days for optimal taste.",
+        "price": 28.99,
+        "badge": "Premium",
+        "category": "beef",
+        "image": "/images/uploads/ribeye.jpg",
+        "featured": true
+      },
+      {
+        "name": "Grass-Fed Ground Beef",
+        "description": "100% grass-fed, lean 85/15 blend.",
+        "price": 18.99,
+        "badge": "Fresh",
+        "category": "beef",
+        "image": "/images/uploads/ground-beef.jpg",
+        "featured": false
+      },
+      {
+        "name": "Wagyu Beef Tenderloin",
+        "description": "Ultra-premium Wagyu with exceptional marbling.",
+        "price": 89.99,
+        "badge": "Wagyu",
+        "category": "beef",
+        "image": "/images/uploads/wagyu.jpg",
+        "featured": false
+      }
+    ]
+  }
+  
