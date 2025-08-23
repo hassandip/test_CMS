@@ -7,6 +7,15 @@
       "description": "d7ytd1",
       "image": "/images/uploads/placeholder.jpg",
       "price": 784
+    },
+    {
+      "category": "other",
+      "featured": false,
+      "name": "chicken",
+      "description": "ef ew",
+      "price": 100,
+      "badge": "Wagyu",
+      "image": "/images/uploads/picture1.png"
     }
   ]
 }
