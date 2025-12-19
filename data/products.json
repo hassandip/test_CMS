@@ -16,6 +16,14 @@
       "price": 100,
       "badge": "Wagyu",
       "image": "/images/uploads/picture1.png"
+    },
+    {
+      "category": "beef",
+      "featured": false,
+      "name": "bmw",
+      "description": "fnoebnoebfojw",
+      "price": 5000,
+      "image": "/images/uploads/amazon-echo-amazon-com-computer-icons-amazon-alexa-dialoge-5dbd4710fffddac61381592852cdf9f1.png"
     }
   ]
 }
